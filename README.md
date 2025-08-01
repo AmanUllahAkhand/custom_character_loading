@@ -6,6 +6,6 @@ This Flutter project demonstrates a **custom animated loading dialog** that cycl
 
 - 🌀 **AnimatedSwitcher** with rotation transition  
 - 🔁 **ValueNotifier**-driven image cycling every second  
-- ⏱️ **Auto-dismiss** after 7 seconds  
+- ⏱️ **Auto-dismiss** after few seconds  
 - ✅ Clean navigation to a new screen  
 - 🎯 Reusable and easy to integrate in other projects
