@@ -1,18 +1,11 @@
-# custom_character_loading
+# 🚀 Custom Character Loading Dialog in Flutter
 
-A new Flutter project.
+This Flutter project demonstrates a **custom animated loading dialog** that cycles through social media icons using `AnimatedSwitcher` and `ValueNotifier`. After a short delay, it automatically navigates to a `ThankYouScreen`.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# custom_character_loading
-# custom_character_loading
+- 🌀 **AnimatedSwitcher** with rotation transition  
+- 🔁 **ValueNotifier**-driven image cycling every second  
+- ⏱️ **Auto-dismiss** after 7 seconds  
+- ✅ Clean navigation to a new screen  
+- 🎯 Reusable and easy to integrate in other projects
